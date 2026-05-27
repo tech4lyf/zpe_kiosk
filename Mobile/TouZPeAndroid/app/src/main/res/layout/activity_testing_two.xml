@@ -1,0 +1,1514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#b9c8db"
+    android:orientation="vertical"
+    tools:context=".testing.TestingTwo">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_16sdp"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:fontFamily="@font/roboto_medium"
+
+        android:text="Bill Payment Service "/>
+   <androidx.cardview.widget.CardView
+       android:layout_width="match_parent"
+       app:cardBackgroundColor="#fafafa"
+       android:layout_margin="@dimen/_10sdp"
+       app:cardElevation="5dp"
+      android:paddingVertical="@dimen/_10sdp"
+       android:paddingHorizontal="@dimen/_10sdp"
+
+       app:cardCornerRadius="@dimen/_10sdp"
+       android:layout_height="wrap_content">
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="vertical">
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:weightSum="4"
+               android:layout_marginHorizontal="@dimen/_5sdp"
+               android:orientation="horizontal">
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:textAlignment="center"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+
+           </LinearLayout>
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:weightSum="4"
+               android:layout_marginHorizontal="@dimen/_5sdp"
+               android:orientation="horizontal">
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:textAlignment="center"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+
+           </LinearLayout>
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:weightSum="4"
+               android:layout_marginHorizontal="@dimen/_5sdp"
+               android:orientation="horizontal">
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+
+           </LinearLayout>
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginBottom="@dimen/_10sdp"
+               android:weightSum="4"
+               android:layout_marginHorizontal="@dimen/_5sdp"
+               android:orientation="horizontal">
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="vertical"
+                   android:layout_margin="@dimen/_5sdp"
+                   android:background="@android:color/transparent"
+                   android:layout_height="wrap_content"
+                   android:outlineProvider="bounds"
+                   android:clipToOutline="true"
+                   android:layout_weight="1">
+                   <androidx.cardview.widget.CardView
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       android:minHeight="@dimen/_60sdp"
+                       app:cardElevation="4dp"
+
+                       android:layout_margin="@dimen/_2sdp"
+
+                       android:paddingVertical="@dimen/_20sdp"
+                       app:cardCornerRadius="@dimen/_10sdp"
+                       app:cardBackgroundColor="#edeef2"
+                       app:cardPreventCornerOverlap="true">
+                       <LinearLayout
+                           android:layout_width="wrap_content"
+                           android:gravity="center"
+                           android:layout_gravity="center"
+                           android:layout_height="match_parent">
+                           <ImageView
+                               android:layout_width="@dimen/_25sdp"
+                               android:layout_gravity="center"
+
+                               android:layout_height="@dimen/_25sdp"
+                               android:src="@drawable/icon_mobileprepaid">
+
+                           </ImageView>
+
+                       </LinearLayout>
+
+                   </androidx.cardview.widget.CardView>
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:text="Mobile Recharge"
+                       android:textAlignment="center"
+                       android:textColor="@color/black"
+                       android:fontFamily="@font/roboto_regular"
+                       android:textSize="@dimen/_12sdp"
+                       android:layout_marginTop="@dimen/_2sdp"
+                       android:layout_height="wrap_content"/>
+               </LinearLayout>
+
+           </LinearLayout>
+       </LinearLayout>
+
+
+       <androidx.cardview.widget.CardView
+           android:id="@+id/layoutBalance"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:layout_below="@+id/slider"
+           app:cardElevation="@dimen/_10sdp"
+           app:cardPreventCornerOverlap="true"
+           android:visibility="gone"
+           app:cardBackgroundColor="@color/white"
+           app:cardCornerRadius="@dimen/_5sdp"
+           android:layout_marginHorizontal="@dimen/_10sdp"
+           android:layout_marginTop="@dimen/_10sdp"
+           >
+           <LinearLayout
+               android:id="@+id/layoutshowamoutBalance"
+               android:layout_width="match_parent"
+
+               android:layout_height="wrap_content"
+               android:orientation="horizontal"
+               android:layout_gravity="center"
+
+               android:padding="@dimen/_10sdp"
+               android:visibility="visible">
+
+
+
+               <ImageView
+                   android:layout_width="@dimen/_30sdp"
+                   android:layout_height="@dimen/_30sdp"
+                   android:padding="@dimen/_1sdp"
+                   android:backgroundTint="@color/purple"
+                   android:background="@drawable/wallet_background"
+
+                   android:src="@drawable/my_wallet_tran"/>
+               <TextView
+
+                   android:layout_width="wrap_content"
+                   android:layout_gravity="center"
+                   android:id="@+id/tvWalletBalance"
+                   android:textStyle="bold"
+                   android:textSize="14sp"
+                   android:layout_marginLeft="@dimen/_10sdp"
+                   android:layout_height="wrap_content"
+                   android:text="Wallet Balacne is"/>
+           </LinearLayout>
+       </androidx.cardview.widget.CardView>
+
+       <TextView
+           android:id="@+id/tvCagegory"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+
+           android:layout_below="@+id/layoutBalance"
+           android:textStyle="bold"
+
+           android:layout_marginTop="@dimen/_10sdp"
+           android:layout_marginBottom="@dimen/_5sdp"
+           android:layout_marginStart="10dp"
+           android:fontFamily="@font/roboto_light"
+           android:visibility="gone"
+
+
+           android:text="Bill Payments"
+           android:textColor="@color/black" />
+
+
+       <androidx.cardview.widget.CardView
+           android:layout_width="match_parent"
+           app:cardElevation="@dimen/_10sdp"
+           android:elevation="@dimen/_10sdp"
+           android:layout_below="@+id/tvCagegory"
+           android:layout_height="wrap_content"
+           app:cardBackgroundColor="@color/purple"
+           android:alpha="0.9"
+
+           android:layout_marginBottom="@dimen/_20sdp"
+           app:cardCornerRadius="@dimen/_10sdp"
+           android:layout_marginHorizontal="@dimen/_10sdp"
+           >
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_marginTop="@dimen/_10sdp"
+               android:layout_height="wrap_content"
+               android:orientation="vertical">
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="horizontal"
+                   android:weightSum="2"
+                   android:layout_height="wrap_content">
+                   <LinearLayout
+                       android:id="@+id/cvMobileRechanges"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+                       <androidx.cardview.widget.CardView
+                           android:id="@+id/parentMobileRechanges"
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:background="@color/white"
+                           android:backgroundTint="@color/white"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_60sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/mobile"
+                                   />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:layout_marginBottom="@dimen/_5sdp"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text="Mobile Prepaid"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+
+
+                   </LinearLayout>
+                   <LinearLayout
+                       android:id="@+id/layoutDTH"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           android:backgroundTint="@color/white"
+                           app:cardBackgroundColor="@color/white"
+                           android:background="@color/white"
+
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_60sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/tv" />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:layout_marginBottom="@dimen/_10sdp"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text="DTH Recharge"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+
+                   </LinearLayout>
+
+
+
+
+
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="horizontal"
+                   android:weightSum="4"
+                   android:layout_height="wrap_content">
+                   <LinearLayout
+                       android:id="@+id/layoutMobilePostPaid"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_70sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/mobile"
+                                   />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text="Mobile Postpaid"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+                   </LinearLayout>
+                   <LinearLayout
+                       android:id="@+id/layoutElectricity"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_70sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/lightning"
+                                   />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text="Electricity Bills"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+
+                   </LinearLayout>
+                   <LinearLayout
+                       android:id="@+id/layoutWater"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_70sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/faucet" />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text="Water \nBills"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+
+                   </LinearLayout>
+                   <LinearLayout
+                       android:id="@+id/layoutLPG"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_70sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/icongas" />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:textAlignment="center"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text=" Gas \nBills"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+
+                   </LinearLayout>
+
+
+
+               </LinearLayout>
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:orientation="horizontal"
+                   android:layout_marginBottom="@dimen/_20sdp"
+                   android:weightSum="4"
+                   android:layout_height="wrap_content">
+                   <LinearLayout
+                       android:id="@+id/layoutFastTag"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_70sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/toll" />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text="Fastag Recharge"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+
+                   </LinearLayout>
+                   <LinearLayout
+                       android:id="@+id/layoutLoanRepayment"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_70sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/loan" />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:textSize="@dimen/_10sdp"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:gravity="center"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text="Loan Repayment"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+
+                   </LinearLayout>
+                   <LinearLayout
+                       android:id="@+id/layoutBroadBank"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_70sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/router" />
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:width="@dimen/_100sdp"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:textSize="@dimen/_10sdp"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:text="Broadband Bills"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+
+                   </LinearLayout>
+                   <LinearLayout
+                       android:id="@+id/layoutInsurance"
+                       android:layout_width="0dp"
+                       android:layout_height="wrap_content"
+                       android:layout_weight="1"
+
+                       android:elevation="20dp"
+                       android:orientation="vertical"
+                       android:padding="10dp">
+
+
+
+                       <androidx.cardview.widget.CardView
+                           android:layout_width="match_parent"
+                           android:layout_height="wrap_content"
+                           app:cardElevation="10dp"
+                           android:layout_marginHorizontal="@dimen/_1sdp"
+                           app:cardUseCompatPadding="false"
+                           android:outlineAmbientShadowColor="@color/white"
+                           app:cardPreventCornerOverlap="true"
+                           app:cardBackgroundColor="@color/white"
+                           android:paddingVertical="@dimen/_10sdp"
+                           app:cardCornerRadius="@dimen/_10sdp"
+                           android:layout_marginBottom="@dimen/_2sdp"
+                           android:minHeight="@dimen/_70sdp">
+                           <LinearLayout
+                               android:layout_width="match_parent"
+                               android:layout_height="wrap_content"
+                               android:orientation="vertical">
+
+
+
+                               <ImageView
+                                   android:layout_width="@dimen/_40sdp"
+                                   android:layout_height="@dimen/margin_40_dp"
+                                   android:layout_gravity="center"
+                                   android:elevation="10dp"
+                                   android:padding="@dimen/_5sdp"
+                                   android:scaleType="fitCenter"
+                                   android:src="@drawable/family"/>
+                               <TextView
+                                   android:layout_width="wrap_content"
+                                   android:layout_height="wrap_content"
+                                   android:layout_gravity="center"
+                                   android:gravity="center"
+                                   android:paddingVertical="@dimen/_2sdp"
+                                   android:fontFamily="@font/roboto_light"
+                                   android:text="Insurance Bills"
+                                   android:textColor="@color/black" />
+                           </LinearLayout>
+
+                       </androidx.cardview.widget.CardView>
+
+                   </LinearLayout>
+
+
+
+               </LinearLayout>
+           </LinearLayout>
+
+       </androidx.cardview.widget.CardView>
+
+   </androidx.cardview.widget.CardView>
+
+</LinearLayout>

@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NDR-2000_Demo_Software", "NDR-2000_Demo_Software\NDR-2000_Demo_Software.csproj", "{ED3DD234-E481-40D6-8277-6FFCA315A903}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED3DD234-E481-40D6-8277-6FFCA315A903}.Debug|x86.ActiveCfg = Debug|x86
+		{ED3DD234-E481-40D6-8277-6FFCA315A903}.Debug|x86.Build.0 = Debug|x86
+		{ED3DD234-E481-40D6-8277-6FFCA315A903}.Release|x86.ActiveCfg = Release|x86
+		{ED3DD234-E481-40D6-8277-6FFCA315A903}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

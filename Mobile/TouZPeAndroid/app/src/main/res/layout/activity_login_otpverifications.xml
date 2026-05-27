@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".authScreen.LoginOTPVerifications">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/layoutWhatisYourMobileNumber"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_150sdp"
+            android:background="@drawable/bottomrightroundbackground">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+                android:fontFamily="@font/roboto_regular"
+                
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="@dimen/_10sdp"
+                android:text="Verify with Your MPIN"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_18sdp"
+                tools:ignore="HardcodedText" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/layoutWhatisYourMobileNumber"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:paddingHorizontal="@dimen/_10sdp">
+
+            <TextView
+                android:id="@+id/tvPleaseEnterMobileNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/roboto_regular"
+                
+                android:text="@string/please_enter_code_send_to"
+
+                android:textColor="@color/grayplaceholdercolor"
+                android:textSize="@dimen/_12sdp" />
+
+            <LinearLayout
+                android:id="@+id/layoutMobileNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvPleaseEnterMobileNumber"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvMobileNumber"
+
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+
+                    android:text="+1326588544"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_12sdp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    
+
+                    android:textColor="@color/grayplaceholdercolor"
+                    android:textSize="@dimen/_10sdp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutOtp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutMobileNumber"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_25sdp"
+                android:layout_weight="6"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/_10sdp"
+                android:paddingVertical="@dimen/_10sdp"
+                android:weightSum="6">
+
+                <EditText
+                    android:id="@+id/etFirst"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_weight="1"
+                    android:paddingHorizontal="@dimen/_10sdp"
+                    android:paddingVertical="@dimen/_10sdp"
+
+                    android:background="@drawable/grayborderroundshape"
+
+                    android:inputType="numberPassword"
+                    
+                    android:hint="@string/_0"
+
+                    android:maxLength="1"
+                    android:textAlignment="center"
+                    android:textColor="@color/textcolor"
+                    android:textColorHint="@color/grayplaceholdercolor" />
+
+                <EditText
+                    android:id="@+id/etSecond"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:paddingHorizontal="@dimen/_10sdp"
+                    android:fontFamily="@font/roboto_regular"
+                    android:paddingVertical="@dimen/_10sdp"
+
+                    android:background="@drawable/grayborderroundshape"
+
+                    android:inputType="numberPassword"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    
+                    android:hint="@string/_0"
+                    android:maxLength="1"
+                    android:textAlignment="center"
+                    android:textColor="@color/textcolor"
+                    android:textColorHint="@color/grayplaceholdercolor" />
+
+                <EditText
+                    android:id="@+id/etThired"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/roboto_regular"
+                    android:paddingHorizontal="@dimen/_10sdp"
+                    android:paddingVertical="@dimen/_10sdp"
+
+                    android:background="@drawable/grayborderroundshape"
+
+                    android:inputType="numberPassword"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:hint="@string/_0"
+
+                    android:maxLength="1"
+                    android:textAlignment="center"
+                    android:textColor="@color/textcolor"
+                    android:textColorHint="@color/grayplaceholdercolor" />
+
+                <EditText
+                    android:id="@+id/etForth"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:paddingHorizontal="@dimen/_10sdp"
+                    android:paddingVertical="@dimen/_10sdp"
+                    android:fontFamily="@font/roboto_regular"
+
+                    android:background="@drawable/grayborderroundshape"
+
+                    android:inputType="numberPassword"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:hint="@string/_0"
+                    android:maxLength="1"
+                    android:textAlignment="center"
+                    android:textColor="@color/textcolor"
+                    android:textColorHint="@color/grayplaceholdercolor" />
+
+                <EditText
+                    android:id="@+id/etFifth"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+
+                    android:fontFamily="@font/roboto_regular"
+                    android:paddingHorizontal="@dimen/_10sdp"
+                    android:paddingVertical="@dimen/_10sdp"
+
+                    android:background="@drawable/grayborderroundshape"
+
+                    android:inputType="numberPassword"
+                    
+                    android:hint="0"
+                    android:maxLength="1" android:layout_marginLeft="@dimen/_5sdp"
+                    android:textAlignment="center"
+                    android:textColor="@color/textcolor"
+                    android:textColorHint="@color/grayplaceholdercolor" />
+
+                <EditText
+                    android:id="@+id/etSixth"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:paddingHorizontal="@dimen/_10sdp"
+                    android:paddingVertical="@dimen/_10sdp"
+                    android:fontFamily="@font/roboto_regular"
+
+                    android:background="@drawable/grayborderroundshape"
+
+                    android:inputType="numberPassword"
+                    
+                    android:hint="0"
+                    android:maxLength="1"
+                    android:textAlignment="center"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:textColor="@color/textcolor"
+                    android:textColorHint="@color/grayplaceholdercolor" />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvRequestId"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutOtp"
+                android:visibility="gone"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_weight="1"
+
+                android:text="+1326588544"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvRequestId"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:background="@drawable/buttonbackgorund"
+                
+                android:text="Verify "
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/btnLogin"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_20sdp"
+
+                android:textColor="@color/grayplaceholdercolor"
+                android:textSize="@dimen/_14sdp" />
+
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+</androidx.core.widget.NestedScrollView>

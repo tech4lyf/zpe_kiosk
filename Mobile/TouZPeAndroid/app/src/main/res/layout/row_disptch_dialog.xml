@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginStart="@dimen/margin_20_dp"
+    android:layout_marginTop="@dimen/margin_20_dp"
+    android:layout_marginBottom="@dimen/dimen_50dp"
+    android:layout_marginEnd="@dimen/margin_20_dp"
+    android:background="@color/white"
+    app:cardBackgroundColor="@color/purple"
+    app:cardCornerRadius="@dimen/margin_20_dp"
+    app:cardElevation="@dimen/margin_30_dp"
+    app:cardMaxElevation="@dimen/margin_40_dp"
+    app:cardPreventCornerOverlap="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tv_pop_dialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/margin_20_dp"
+            android:text="Alert"
+
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_pop_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_pop_dialog"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/dimen_50dp"
+            android:padding="@dimen/margin_20_dp"
+            android:text="Are Your Sure ? You want to Send this Transaction for Dispute?"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="@dimen/margin_16_dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_50dp"
+            android:layout_below="@+id/tv_pop_message"
+            android:layout_marginTop="@dimen/dimen_50dp"
+            android:layout_marginBottom="@dimen/margin_20_dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_no"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_margin="@dimen/margin_5_dp"
+                android:layout_weight="1"
+                android:background="@color/purple"
+                android:gravity="center"
+                android:minHeight="@dimen/margin_40_dp"
+                android:text="Cancel"
+
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_yes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_margin="@dimen/margin_5_dp"
+                android:layout_weight="1"
+                android:background="@drawable/red_round_corner_background"
+                android:gravity="center"
+                android:minHeight="@dimen/margin_40_dp"
+                android:text="Yes"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,1060 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".wallet.WithDrawMoney">
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/row_toolbar" />
+
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/toolbar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardElevation="@dimen/_20sdp"
+                app:cardPreventCornerOverlap="true"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                app:cardCornerRadius="@dimen/_10sdp"
+                app:cardBackgroundColor="@color/white"
+                >
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Instructions"
+                        android:id="@+id/tvInstractionTitle"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_14sdp"
+                        android:fontFamily="@font/roboto_regular"
+                        android:textStyle="bold"/>
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerviewInstractions"
+                        android:layout_width="match_parent"
+                        android:layout_below="@+id/tvInstractionTitle"
+
+                        android:layout_height="wrap_content" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/layoutBalance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardElevation="@dimen/_10sdp"
+                app:cardPreventCornerOverlap="true"
+
+                android:visibility="visible"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="@dimen/_5sdp"
+                android:layout_marginHorizontal="@dimen/_10sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                >
+                <LinearLayout
+                    android:id="@+id/layoutshowamoutBalance"
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_gravity="center"
+
+                    android:padding="@dimen/_10sdp"
+                    android:visibility="visible">
+
+
+
+                    <ImageView
+                        android:layout_width="@dimen/_30sdp"
+                        android:layout_height="@dimen/_30sdp"
+                        android:padding="@dimen/_1sdp"
+                        android:backgroundTint="@color/purple"
+                        android:background="@drawable/wallet_background"
+
+                        android:src="@drawable/my_wallet_tran"/>
+                    <TextView
+
+                        android:layout_width="wrap_content"
+                        android:layout_gravity="center"
+                        android:id="@+id/tvWalletBalance"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/roboto_regular"
+                        android:layout_marginLeft="@dimen/_10sdp"
+                        android:layout_height="wrap_content"
+                        android:text=""/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardElevation="@dimen/_20sdp"
+                app:cardPreventCornerOverlap="true"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                app:cardCornerRadius="@dimen/_10sdp"
+                app:cardBackgroundColor="@color/white">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <RelativeLayout
+                        android:id="@+id/layoutDropDown"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_marginBottom="@dimen/_10sdp"
+                        android:layout_below="@+id/recyclerviewInstractions"
+                        android:layout_marginHorizontal="@dimen/_10sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+
+                        android:background="@drawable/all_corner_round">
+
+
+                        <Spinner
+                            android:id="@+id/spinnerStatus"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_toStartOf="@+id/ivStatus"
+                            android:backgroundTint="@color/black"
+                            android:popupElevation="@dimen/margin_10_dp" />
+
+                        <ImageView
+                            android:id="@+id/ivStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="@dimen/margin_5_dp"
+                            android:src="@drawable/icon_drop_down"
+                            android:visibility="gone" />
+
+                    </RelativeLayout>
+                    <LinearLayout
+                        android:id="@+id/layoutCharges"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_below="@+id/layoutDropDown"
+                        android:elevation="@dimen/_20sdp"
+                        android:orientation="vertical"
+
+                        android:padding="10dp"
+                        android:visibility="gone">
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:outlineAmbientShadowColor="@color/white"
+                            android:outlineSpotShadowColor="@color/white"
+                            app:cardPreventCornerOverlap="true"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginRight="@dimen/_5sdp"
+                            app:cardCornerRadius="@dimen/_10sdp"
+                            app:cardBackgroundColor="@color/white"
+                            >
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:orientation="vertical"
+                                android:layout_height="wrap_content">
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Get 10 % off"
+                                    android:fontFamily="@font/roboto_regular"
+                                    android:visibility="gone"
+
+                                    android:layout_marginLeft="@dimen/_10sdp"
+                                    android:textColor="@color/white"
+                                    android:textSize="@dimen/_18sdp"
+                                    android:textStyle="bold"
+                                    android:id="@+id/tvOffer"/>
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="horizontal">
+                                    <ImageView
+                                        android:layout_width="@dimen/_30sdp"
+                                        android:layout_height="@dimen/_30sdp"
+                                        android:src="@drawable/iconbank"/>
+                                    <TextView
+                                        android:id="@+id/tvUPIDetails"
+                                        android:layout_width="match_parent"
+                                        android:fontFamily="@font/roboto_regular"
+                                        android:layout_height="wrap_content"
+                                        android:padding="10dp"
+                                        android:text="Bank Details"
+                                        android:textColor="@color/black"
+                                        android:textSize="16sp" />
+                                </LinearLayout>
+
+
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical">
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:orientation="vertical">
+
+
+                                        <TextView
+                                            android:id="@+id/tvUPINameTitle"
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:padding="10dp"
+                                            android:visibility="gone"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:text="Bank Name"
+                                            android:textColor="@color/black"
+                                            android:textSize="16sp" />
+
+                                        <TextView
+                                            android:id="@+id/tvUPIName"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="10dp"
+                                            android:visibility="gone"
+                                            android:layout_marginTop="-8dp"
+                                            android:textColor="@color/black"
+                                            android:textSize="15sp"
+                                            tools:text="211346978511" />
+                                        <com.google.android.material.textfield.TextInputLayout
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:textColorHint="@color/blue"
+                                            android:outlineAmbientShadowColor="@color/blue"
+                                            app:counterOverflowTextColor="@color/blue"
+                                            android:outlineSpotShadowColor="@color/blue"
+
+                                            android:id="@+id/layoutEditTExtcoupne"
+                                            >
+
+                                            <EditText
+                                                android:id= "@+id/etBankName"
+
+                                                android:fontFamily="@font/roboto_regular"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content"
+                                                android:autofillHints="creditCardNumber"
+                                                android:backgroundTint="@android:color/transparent"
+                                                android:hint="Bank Name"
+
+                                                android:editable="false"
+                                                android:inputType="textCapCharacters"
+                                                android:imeOptions="actionDone"
+                                                android:maxLength="20"
+                                                android:textColor="@color/black"
+
+
+                                                android:paddingLeft="@dimen/margin_5_dp"
+                                                android:textColorHint="@color/blue" />
+                                        </com.google.android.material.textfield.TextInputLayout>
+
+
+
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:id="@+id/tvAccountHolderNameTitle"
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:padding="10dp"
+                                            android:visibility="gone"
+                                            android:text="Bank Account"
+                                            android:textColor="@color/black"
+                                            android:textSize="16sp" />
+
+                                        <TextView
+                                            android:id="@+id/tvAccountHolderName"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:visibility="gone"
+                                            android:layout_marginStart="10dp"
+                                            android:layout_marginTop="-8dp"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:textColor="@color/black"
+                                            android:textSize="15sp"
+                                            tools:text="211346978511" />
+
+                                        <com.google.android.material.textfield.TextInputLayout
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:textColorHint="@color/blue"
+                                            android:outlineAmbientShadowColor="@color/blue"
+                                            app:counterOverflowTextColor="@color/blue"
+                                            android:outlineSpotShadowColor="@color/blue"
+
+                                            android:id="@+id/layoutetBankAccountName"
+                                            >
+
+                                            <EditText
+                                                android:id= "@+id/etAccountAccount"
+
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content"
+                                                android:fontFamily="@font/roboto_regular"
+                                                android:autofillHints="creditCardNumber"
+                                                android:backgroundTint="@android:color/transparent"
+                                                android:hint="Bank Account"
+
+                                                android:editable="false"
+                                                android:inputType="textCapCharacters"
+                                                android:imeOptions="actionDone"
+                                                android:maxLength="20"
+                                                android:textColor="@color/black"
+
+
+                                                android:paddingLeft="@dimen/margin_5_dp"
+                                                android:textColorHint="@color/blue" />
+                                        </com.google.android.material.textfield.TextInputLayout>
+
+
+
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:orientation="vertical"
+                                        android:visibility="gone">
+
+                                        <TextView
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:padding="10dp"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:text="Account Holder Name"
+                                            android:textColor="@color/black"
+                                            android:textSize="16sp" />
+
+                                        <TextView
+                                            android:id="@+id/upiAccountHolderName"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="10dp"
+                                            android:layout_marginTop="-8dp"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:textColor="@color/black"
+                                            android:textSize="15sp"
+                                            tools:text="0.0" />
+                                    </LinearLayout>
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical">
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:orientation="vertical">
+
+                                        <TextView
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:padding="10dp"
+                                            android:visibility="gone"
+                                            android:text="Bank Account Name"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:textColor="@color/black"
+                                            android:textSize="16sp" />
+
+                                        <TextView
+                                            android:id="@+id/paymenttype"
+                                            android:layout_width="match_parent"
+                                            android:visibility="gone"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="10dp"
+                                            android:layout_marginTop="-8dp"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:textColor="@color/black"
+                                            android:textSize="15sp"
+
+                                            tools:text="211346978511" />
+
+                                        <com.google.android.material.textfield.TextInputLayout
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:textColorHint="@color/blue"
+                                            android:outlineAmbientShadowColor="@color/blue"
+                                            app:counterOverflowTextColor="@color/blue"
+                                            android:outlineSpotShadowColor="@color/blue"
+
+                                            android:id="@+id/layoutBankAccountName"
+                                            >
+
+                                            <EditText
+                                                android:id= "@+id/etBankaccountName"
+
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content"
+                                                android:autofillHints="creditCardNumber"
+                                                android:backgroundTint="@android:color/transparent"
+                                                android:hint="Bank Account Name"
+                                                android:fontFamily="@font/roboto_regular"
+
+                                                android:editable="false"
+                                                android:inputType="textCapCharacters"
+                                                android:imeOptions="actionDone"
+                                                android:maxLength="20"
+                                                android:textColor="@color/black"
+
+
+                                                android:paddingLeft="@dimen/margin_5_dp"
+                                                android:textColorHint="@color/blue" />
+                                        </com.google.android.material.textfield.TextInputLayout>
+
+
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:orientation="vertical">
+
+                                        <TextView
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:padding="10dp"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:text="Bank IFSC Code"
+                                            android:visibility="gone"
+                                            android:textColor="@color/black"
+                                            android:textSize="16sp" />
+
+                                        <TextView
+                                            android:id="@+id/bankIfScCode"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="10dp"
+                                            android:layout_marginTop="-8dp"
+                                            android:visibility="gone"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:textColor="@color/black"
+                                            android:textSize="15sp"
+                                            tools:text="211346978511" />
+
+                                        <com.google.android.material.textfield.TextInputLayout
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:textColorHint="@color/blue"
+                                            android:outlineAmbientShadowColor="@color/blue"
+                                            app:counterOverflowTextColor="@color/blue"
+                                            android:outlineSpotShadowColor="@color/blue"
+
+                                            android:id="@+id/layoutBankifsc"
+                                            >
+
+                                            <EditText
+                                                android:id= "@+id/etBankIfSc"
+
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content"
+                                                android:autofillHints="creditCardNumber"
+                                                android:backgroundTint="@android:color/transparent"
+                                                android:hint="Bank IFSC Code"
+                                                android:fontFamily="@font/roboto_regular"
+
+                                                android:editable="false"
+                                                android:inputType="textCapCharacters"
+                                                android:imeOptions="actionDone"
+                                                android:maxLength="20"
+                                                android:textColor="@color/black"
+
+
+                                                android:paddingLeft="@dimen/margin_5_dp"
+                                                android:textColorHint="@color/blue" />
+                                        </com.google.android.material.textfield.TextInputLayout>
+
+                                    </LinearLayout>
+
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical">
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:orientation="vertical">
+
+                                        <TextView
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:padding="10dp"
+                                            android:text="Bank Type"
+                                            android:fontFamily="@font/roboto_regular"
+
+                                            android:visibility="gone"
+                                            android:textColor="@color/black"
+                                            android:textSize="16sp" />
+
+                                        <TextView
+                                            android:id="@+id/BankType"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="10dp"
+                                            android:layout_marginTop="-8dp"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:visibility="gone"
+                                            android:textColor="@color/black"
+                                            android:textSize="15sp"
+                                            tools:text="211346978511" />
+
+                                        <com.google.android.material.textfield.TextInputLayout
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:visibility="gone"
+                                            android:textColorHint="@color/blue"
+                                            android:outlineAmbientShadowColor="@color/blue"
+                                            app:counterOverflowTextColor="@color/blue"
+                                            android:outlineSpotShadowColor="@color/blue"
+
+                                            android:id="@+id/layoutbankType"
+                                            >
+
+                                            <EditText
+                                                android:id= "@+id/etBankType"
+
+                                                android:fontFamily="@font/roboto_regular"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content"
+                                                android:autofillHints="creditCardNumber"
+                                                android:backgroundTint="@android:color/transparent"
+                                                android:hint="Bank Type"
+
+                                                android:editable="false"
+                                                android:inputType="textCapCharacters"
+                                                android:imeOptions="actionDone"
+                                                android:maxLength="20"
+                                                android:textColor="@color/black"
+
+
+                                                android:paddingLeft="@dimen/margin_5_dp"
+                                                android:textColorHint="@color/blue" />
+                                        </com.google.android.material.textfield.TextInputLayout>
+
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:id="@+id/layoutBankcharge"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginBottom="@dimen/_10sdp"
+                                        android:layout_weight="1"
+                                        android:orientation="vertical">
+
+                                        <TextView
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:padding="10dp"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:text="Bank Charges"
+                                            android:textColor="@color/black"
+                                            android:visibility="gone"
+                                            android:textSize="16sp" />
+
+                                        <TextView
+                                            android:id="@+id/bankCharges"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginStart="10dp"
+                                            android:layout_marginTop="-8dp"
+                                            android:textColor="@color/black"
+                                            android:visibility="gone"
+                                            android:fontFamily="@font/roboto_regular"
+                                            android:textSize="15sp"
+                                            tools:text="211346978511" />
+                                        <com.google.android.material.textfield.TextInputLayout
+
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:textColorHint="@color/blue"
+                                            android:outlineAmbientShadowColor="@color/blue"
+                                            app:counterOverflowTextColor="@color/blue"
+                                            android:outlineSpotShadowColor="@color/blue"
+
+                                            android:id="@+id/layoutBankChange"
+                                            >
+
+                                            <EditText
+                                                android:id= "@+id/etBankCharge"
+                                                android:fontFamily="@font/roboto_regular"
+
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content"
+                                                android:autofillHints="creditCardNumber"
+                                                android:backgroundTint="@android:color/transparent"
+                                                android:hint="Bank Charge"
+
+                                                android:editable="false"
+                                                android:inputType="textCapCharacters"
+                                                android:imeOptions="actionDone"
+                                                android:maxLength="20"
+                                                android:textColor="@color/black"
+
+
+                                                android:paddingLeft="@dimen/margin_5_dp"
+                                                android:textColorHint="@color/blue" />
+                                        </com.google.android.material.textfield.TextInputLayout>
+
+                                    </LinearLayout>
+
+
+
+
+                                </LinearLayout>
+
+
+                            </LinearLayout>
+                        </androidx.cardview.widget.CardView>
+
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+
+            <LinearLayout
+                android:id="@+id/layoutBank"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutDropDown"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:padding="10dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/reqTypeTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="10dp"
+                    android:text="Account Details"
+                    android:fontFamily="@font/roboto_regular"
+                    android:textColor="@color/black"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/serviceProviderTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="-8dp"
+                    android:fontFamily="@font/roboto_regular"
+                    android:textColor="@color/black"
+                    android:textSize="15sp"
+                    tools:text="UPI CASH DEPOSIT" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvBankNametitle"
+                            android:fontFamily="@font/roboto_regular"
+
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="10dp"
+                            android:text="Bank Name"
+                            android:textColor="@color/black"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/tvBankName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginTop="-8dp"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            tools:text="211346978511" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="10dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:text="Operator ID"
+                            android:textColor="@color/black"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/operatorIdTv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginTop="-8dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            tools:text="0.0" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/depositLl"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvBankAccountNumberTitile"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="10dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:text="Bank Account Number"
+                            android:textColor="@color/black"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/accountNumber"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginTop="-8dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            tools:text="211346978511" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/dateApll"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvAccontNameTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="10dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:text="Bank Account Name"
+                            android:textColor="@color/black"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/bankAccountName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_marginTop="-8dp"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            tools:text="0.0" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvIfscCodeTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="10dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:text="IFSC Code"
+                            android:textColor="@color/black"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/ifScCode"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_marginTop="-8dp"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            tools:text="10.00" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/chargell"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvBankTypeTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/roboto_regular"
+                            android:padding="10dp"
+                            android:text="Bank Type"
+                            android:textColor="@color/black"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/bankType"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginTop="-8dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            tools:text="0.0" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/layoutEnterBankDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutDropDown"
+                android:orientation="vertical">
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardElevation="@dimen/_30sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:layout_marginLeft="@dimen/_10sdp"
+
+                    android:layout_marginRight="@dimen/_10sdp"
+                    app:cardPreventCornerOverlap="true"
+
+                    android:layout_marginTop="@dimen/_10sdp"
+                    app:cardCornerRadius="@dimen/_10sdp"
+                    app:cardBackgroundColor="@color/white">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <EditText
+                            android:id="@+id/amountEdit"
+                            android:layout_width="match_parent"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/margin_10_dp"
+                            android:layout_marginTop="@dimen/margin_10_dp"
+                            android:layout_marginEnd="@dimen/margin_10_dp"
+                            android:layout_marginBottom="@dimen/margin_10_dp"
+                            android:background="@drawable/textinputstyle"
+                            android:hint="Amount"
+
+                            android:inputType="number"
+                            android:maxLength="10"
+                            android:padding="@dimen/txt_size_10sp"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="15sp" />
+
+                        <EditText
+                            android:id="@+id/editConfirmAmount"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            android:layout_marginStart="@dimen/margin_10_dp"
+                            android:layout_marginTop="@dimen/margin_10_dp"
+                            android:layout_marginEnd="@dimen/margin_10_dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_marginBottom="@dimen/margin_10_dp"
+                            android:background="@drawable/textinputstyle"
+                            android:hint="Confirm Amount"
+                            android:inputType="number"
+
+                            android:maxLength="10"
+                            android:padding="@dimen/txt_size_10sp"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="15sp" />
+
+
+                        <EditText
+                            android:id="@+id/editMPIN"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/margin_10_dp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_marginTop="@dimen/margin_10_dp"
+                            android:layout_marginEnd="@dimen/margin_10_dp"
+                            android:layout_marginBottom="@dimen/margin_10_dp"
+                            android:background="@drawable/textinputstyle"
+                            android:hint="MPIN"
+                            android:inputType="numberPassword"
+                            android:maxLength="6"
+                            android:padding="@dimen/txt_size_10sp"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="15sp" />
+
+
+
+                        <RelativeLayout
+                            android:id="@+id/layoutSelectesBanks"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/recyclerviewInstractions"
+                            android:layout_marginHorizontal="@dimen/_10sdp"
+                            android:layout_marginTop="20dp"
+                            android:visibility="gone"
+                            android:background="@drawable/all_corner_round">
+
+
+                            <Spinner
+                                android:id="@+id/spinerBanks"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_toStartOf="@+id/ivBank"
+                                android:backgroundTint="@color/black"
+                                android:popupElevation="@dimen/margin_10_dp" />
+
+                            <ImageView
+                                android:id="@+id/ivBank"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:layout_marginEnd="@dimen/margin_5_dp"
+                                android:src="@drawable/icon_drop_down"
+                                android:visibility="gone" />
+
+                        </RelativeLayout>
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/goToSdk"
+                            android:visibility="gone"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_below="@+id/layoutProfile"
+                            android:layout_marginStart="@dimen/margin_10_dp"
+                            android:layout_marginTop="@dimen/_30sdp"
+                            android:layout_marginEnd="@dimen/margin_10_dp"
+                            android:background="@drawable/buttonbackgorund"
+                            android:text="Submit"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_12sdp" />
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/submitTv"
+                            android:layout_width="match_parent"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/layoutProfile"
+                            android:layout_marginStart="@dimen/margin_10_dp"
+                            android:layout_marginTop="@dimen/_30sdp"
+                            android:layout_marginBottom="@dimen/_10sdp"
+                            android:layout_marginEnd="@dimen/margin_10_dp"
+                            android:background="@drawable/buttonbackgorund"
+
+                            android:text="Send Request"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_12sdp" />
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".deskboard.KycStatus">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/row_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/toolbar">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RelativeLayout
+                android:id="@+id/recyclerviewInstractions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardviewInstraction"
+                    app:cardElevation="@dimen/_30sdp"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardMaxElevation="@dimen/_40sdp"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:paddingStart="@dimen/margin_5_dp"
+                    android:paddingEnd="@dimen/_5sdp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:elevation="@dimen/_30sdp"
+                    >
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Instructions"
+                            android:fontFamily="@font/roboto_regular"
+                            android:id="@+id/tvInstractionTitle"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_14sdp"
+                            android:textStyle="bold"/>
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/rcycler_transaHist"
+                            android:layout_below="@+id/tvInstractionTitle"
+                            android:layout_width="match_parent"
+
+                            android:layout_height="match_parent" />
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardviewminiKyc"
+                    app:cardElevation="@dimen/_30sdp"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    app:cardMaxElevation="@dimen/_40sdp"
+                    android:layout_below="@+id/cardviewInstraction"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:paddingStart="@dimen/margin_5_dp"
+                    android:paddingEnd="@dimen/_5sdp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:elevation="@dimen/_30sdp">
+
+
+
+                    <RelativeLayout
+                        android:id="@+id/layoutSubmitDoc"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        >
+
+
+                        <RelativeLayout
+                            android:id="@+id/splayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="40dp"
+
+
+                            android:layout_margin="@dimen/_10sdp"
+                            android:background="@drawable/textinputstyle">
+
+                            <Spinner
+                                android:id="@+id/spinner"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:padding="@dimen/margin_5_dp" />
+                        </RelativeLayout>
+
+                        <EditText
+                            android:id="@+id/etDocumentNumber"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_below="@+id/splayout"
+                            android:layout_marginStart="@dimen/margin_10_dp"
+                            android:layout_marginEnd="@dimen/margin_10_dp"
+                            android:layout_marginBottom="@dimen/margin_10_dp"
+                            android:background="@drawable/textinputstyle"
+                            android:hint="Doc number"
+                            android:inputType="textCapCharacters"
+                            android:maxLength="11"
+                            android:padding="@dimen/txt_size_10sp"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="15sp" />
+
+
+                        <ImageView
+                            android:id="@+id/aadharfrontIv"
+                            android:layout_width="150dp"
+                            android:layout_height="150dp"
+                            android:layout_below="@+id/etDocumentNumber"
+                            android:layout_marginStart="@dimen/margin_10_dp"
+
+                            android:layout_marginTop="@dimen/_5sdp"
+
+                            android:layout_marginBottom="@dimen/margin_5_dp"
+                            android:background="@drawable/textinputstyle"
+                            android:clickable="false"
+                            android:src="@drawable/icon_add"
+                            app:tint="@color/grayplaceholdercolor" />
+
+                        <androidx.appcompat.widget.AppCompatCheckBox
+                            android:id="@+id/checkbox"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/aadharfrontIv"
+                            android:layout_marginStart="@dimen/margin_10_dp"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_marginBottom="10dp"
+                            android:buttonTint="@color/blue"
+                            android:checked="false"
+                            android:text="Please Agree to Upload Document"
+                            android:visibility="visible" />
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnChangePassword"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/roboto_regular"
+                            android:layout_marginBottom="@dimen/_10sdp"
+                            android:layout_below="@+id/checkbox"
+                            android:layout_marginLeft="@dimen/_10sdp"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:layout_marginRight="@dimen/_10sdp"
+
+                            android:background="@drawable/buttonbackgorund"
+
+                            android:text="Upload Document"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_12sdp" />
+
+
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+            </RelativeLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerviewhistroy"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/recyclerviewInstractions" />
+
+
+        </RelativeLayout>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

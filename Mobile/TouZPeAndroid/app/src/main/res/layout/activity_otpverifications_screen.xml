@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".authScreen.OTPVerificationsScreen">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/layoutWhatisYourMobileNumber"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_150sdp"
+            android:background="@drawable/bottomrightroundbackground">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+
+                android:fontFamily="@font/roboto_regular"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="@dimen/_10sdp"
+                android:text="Verification Code"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_18sdp"
+                tools:ignore="HardcodedText" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/layoutWhatisYourMobileNumber"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:paddingHorizontal="@dimen/_10sdp">
+
+            <TextView
+                android:id="@+id/tvPleaseEnterMobileNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/roboto_regular"
+                android:text="@string/please_enter_code_send_to"
+
+                android:textColor="@color/grayplaceholdercolor"
+                android:textSize="@dimen/_12sdp" />
+
+
+
+            <EditText
+                android:id="@+id/etOtp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+               android:layout_marginTop="@dimen/_30sdp"
+                android:backgroundTint="@color/gray"
+                android:fontFamily="@font/roboto_regular"
+
+
+                android:hint="@string/enterOTP"
+                android:inputType="number"
+                android:maxLength="8"
+                android:textColor="@color/textcolor"
+                android:textColorHint="@color/grayplaceholdercolor" />
+
+
+            <TextView
+                android:id="@+id/tvRequestId"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etOtp"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_weight="1"
+
+                android:text="+1326588544"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10sdp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvRequestId"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:background="@drawable/buttonbackgorund"
+               
+                android:text="Continue "
+                android:fontFamily="@font/roboto_regular"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/btnLogin"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_20sdp"
+
+                android:textColor="@color/grayplaceholdercolor"
+                android:textSize="@dimen/_14sdp" />
+
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+</ScrollView>

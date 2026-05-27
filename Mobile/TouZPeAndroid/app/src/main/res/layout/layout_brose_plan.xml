@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/margin_5_dp"
+    android:layout_marginBottom="@dimen/margin_5_dp"
+    android:elevation="@dimen/margin_5_dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/txtAmt"
+            android:layout_width="90dp"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:background="@drawable/border_grey_1dp"
+            android:gravity="center"
+            android:paddingLeft="@dimen/margin_7_dp"
+            android:paddingTop="@dimen/margin_10_dp"
+            android:paddingRight="@dimen/margin_7_dp"
+            android:paddingBottom="@dimen/margin_10_dp"
+            android:textColor="@color/purple"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/ll_Plan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toLeftOf="@+id/txtAmt">
+
+            <RelativeLayout
+                android:layout_width="@dimen/margin_0_dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.1">
+
+                <TextView
+                    android:id="@+id/txtTalkTimeTitle"
+                    android:layout_width="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_height="wrap_content"
+                    android:text="@string/talktime"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/txtTalkTime"
+                    android:layout_width="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/txtTalkTimeTitle"
+                    android:textColor="@color/black" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="@dimen/margin_0_dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.1"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/txtDataTitle"
+                    android:layout_width="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_height="wrap_content"
+                    android:text="@string/data"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/txtData"
+                    android:layout_width="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/txtDataTitle"
+                    android:text="12.00"
+                    android:textColor="@color/black" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="@dimen/margin_0_dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.1">
+
+                <TextView
+                    android:id="@+id/txtValidityTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:text="@string/validity"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/txtValidity"
+                    android:layout_width="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/txtValidityTitle"
+                    android:textColor="@color/black" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtPlanDetail"
+            android:layout_width="match_parent"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txtAmt"
+            android:layout_marginTop="@dimen/margin_10_dp"
+            android:textColor="@color/black" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

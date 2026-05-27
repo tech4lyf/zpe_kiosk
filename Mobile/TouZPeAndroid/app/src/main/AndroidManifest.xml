@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TouZPe"
+        tools:targetApi="31">
+        <activity
+            android:name=".testing.TestingTwo"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.PayOutHistory"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.DMTReport"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.MATMReport"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.AEPSHistory"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.NewWalletDetails"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.PrivacyPolicyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.AmountTransafer"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.EditProfileDetails"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.NotificationsDetails"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.MyNotificationsList"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.MyOffersDetails"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.MyOffers"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.MordenSideBarScreen"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.Replay"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.SupportUsChat"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.LestChatScreen"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.InsuranceBillPayment"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.BroadBankRecharge"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.LoanRepayment"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.FastTagReachage"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.LpgGasBill"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.WaterBill"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.Electricity"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.MobileRechargePoastpaid"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.MyWithdrawListDetails"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.AddFundListDetails"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.ReportDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.AddFundActivity"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.WithDrawMoney"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.MyWithDrawList"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.AddedFundList"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.ScanQrCode"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.MyWalletStatment"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.AddFund2"
+            android:exported="false" />
+        <activity
+            android:name=".wallet.GenrateQRCode"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.MyTransactonsReport"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.MyTransactionsHistroy"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.BrowsePlanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.DTHRecharge"
+            android:exported="false" />
+        <activity
+            android:name=".recharges.MobileRechanges"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.AddBank"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.BankKycList"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.KycStatus"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.MyServicess"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.MarginIndex"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.AlForgetMPIN"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.ForgetMPINDEC"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.ChangeMPIN"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.ProfileDetails"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.MyAddressList"
+            android:exported="false" />
+        <activity
+            android:name=".authScreen.OTPVerificationScreen"
+            android:exported="false" />
+        <activity
+            android:name=".authScreen.UserRegistractionsActivtity"
+            android:exported="false" />
+        <activity
+            android:name=".authScreen.OTPForForgetMPIN"
+            android:exported="false" />
+        <activity
+            android:name=".testing.Testing"
+            android:exported="true" />
+        <activity
+            android:name=".authScreen.ForgetMPIN"
+            android:exported="false" />
+        <activity
+            android:name=".authScreen.LoginOTPVerifications"
+            android:exported="false" />
+        <activity
+            android:name=".deskboard.HomeScreen"
+            android:exported="false" />
+        <activity
+            android:name=".authScreen.OTPVerificationsScreen"
+            android:exported="false" />
+        <activity
+            android:name=".authScreen.LoginScreen"
+            android:exported="false" />
+        <activity
+            android:name=".authScreen.SplashScreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_path" />
+        </provider>
+
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+
+        <activity
+            android:name="com.theartofdev.edmodo.cropper.CropImageActivity"
+            android:theme="@style/Base.Theme.AppCompat" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_path" />
+        </provider>
+    </application>
+
+</manifest>

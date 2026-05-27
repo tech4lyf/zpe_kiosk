@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/margin_20_dp"
+    android:layout_marginTop="@dimen/margin_50_dp"
+    android:layout_marginEnd="@dimen/margin_20_dp"
+    android:background="#efefef"
+    android:minHeight="250dp"
+    app:cardBackgroundColor="#efefef"
+    app:cardCornerRadius="@dimen/margin_20_dp"
+    app:cardElevation="@dimen/margin_25_dp"
+    app:cardMaxElevation="@dimen/margin_25_dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="@dimen/margin_20_dp">
+
+        <ImageView
+            android:id="@+id/iv_errer"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/margin_20_dp"
+            android:src="@drawable/iconnavihome" />
+
+        <TextView
+            android:id="@+id/tv_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/iv_errer"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/margin_50_dp"
+            android:padding="@dimen/margin_10_dp"
+            android:fontFamily="@font/roboto_regular"
+            android:text="Message"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btn_ok"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_message"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/margin_25_dp"
+            android:background="@drawable/googleg_standard_color_18"
+            android:gravity="center"
+            android:minWidth="@dimen/margin_120_dp"
+            android:minHeight="@dimen/margin_40_dp"
+            android:text="Ok"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

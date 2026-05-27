@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="@dimen/margin_5_dp"
+    android:layout_marginBottom="@dimen/margin_5_dp"
+    android:elevation="@dimen/margin_5_dp"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_marginLeft="@dimen/_5sdp"
+        android:layout_marginRight="@dimen/_5sdp"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/_5sdp"
+        android:padding="1dp">
+
+
+        <RelativeLayout
+            android:id="@+id/rl1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/txtTransactionID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_toStartOf="@+id/txtCharges"
+                android:fontFamily="@font/roboto_regular"
+                android:maxLines="4"
+                android:minLines="1"
+                android:textColor="@color/colorText"
+                android:textSize="14sp"
+                tools:text="Commissions: 100013" />
+
+            <TextView
+                android:id="@+id/txtCharges"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_alignParentEnd="true"
+                android:maxLines="4"
+                android:minLines="1"
+                android:textColor="@color/colorText"
+                android:textSize="14sp"
+                tools:text="Charges: 0" />
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:id="@+id/rl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/rl1"
+            android:layout_marginTop="@dimen/margin_10_dp">
+
+            <TextView
+
+                android:id="@+id/txtTitle"
+                android:layout_width="wrap_content"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                tools:text="Amount Range : 1000-2000" />
+
+            <TextView
+                android:id="@+id/txtStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_centerVertical="true"
+                android:gravity="center"
+                android:text="Active: YES"
+                android:textColor="@color/colorText"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/txtProvider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/rl"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_marginTop="@dimen/margin_10_dp"
+            android:maxLines="1"
+            android:minLines="1"
+            android:textColor="@color/colorText"
+            android:textSize="14sp"
+            tools:text="UPI QR Payment" />
+        <TextView
+
+            android:id="@+id/txtDate"
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/txtProvider"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_marginTop="@dimen/margin_5_dp"
+
+            android:minLines="1"
+            android:textColor="@color/colorText"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="UPI QR Payment" />
+
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

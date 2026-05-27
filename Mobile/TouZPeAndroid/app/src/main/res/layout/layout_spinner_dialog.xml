@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/margin_12_dp">
+
+        <ImageView
+            android:id="@+id/img_operator"
+            android:layout_width="@dimen/margin_40_dp"
+            android:layout_height="@dimen/margin_40_dp"
+            android:layout_gravity="center_vertical"
+            android:layout_margin="@dimen/margin_5_dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/text1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="@dimen/margin_10_dp"
+            android:drawableRight="@drawable/ic_radio_button_checked_black_24dp"
+            android:ellipsize="marquee"
+            android:gravity="center_vertical"
+            android:padding="@dimen/margin_5_dp"
+            android:singleLine="true"
+            android:text="@string/enterMobile"
+            android:textColor="@color/colorText"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/margin_1_dp"
+        android:background="#ddd" />
+</LinearLayout>

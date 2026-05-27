@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".deskboard.ForgetMPINDEC">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/layoutWhatisYourMobileNumber"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_150sdp"
+            android:background="@drawable/bottomrightroundbackground">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="50dp"
+                android:fontFamily="@font/roboto_regular"
+               
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="@dimen/_10sdp"
+                android:text="Forget MPIN"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_18sdp"
+                tools:ignore="HardcodedText" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/layoutWhatisYourMobileNumber"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:paddingHorizontal="@dimen/_10sdp">
+
+            <TextView
+                android:id="@+id/tvPleaseEnterMobileNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/roboto_regular"
+               
+                android:text="Please Click on Send OTP to Get OTP on your Registered Mobile "
+
+                android:textColor="@color/grayplaceholdercolor"
+                android:textSize="@dimen/_12sdp" />
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvPleaseEnterMobileNumber"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:fontFamily="@font/roboto_regular"
+                android:background="@drawable/buttonbackgorund"
+               
+                android:text="Send OTP"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+</ScrollView>

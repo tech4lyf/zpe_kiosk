@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/margin_20_dp"
+    android:layout_marginTop="@dimen/margin_25_dp"
+    android:layout_marginEnd="20dp"
+    android:background="@color/white"
+    app:cardBackgroundColor="#efefef"
+    app:cardCornerRadius="@dimen/margin_20_dp"
+    app:cardElevation="@dimen/margin_25_dp"
+    app:cardMaxElevation="@dimen/margin_25_dp"
+    app:cardPreventCornerOverlap="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="@dimen/margin_20_dp">
+
+        <TextView
+            android:id="@+id/tv_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:minHeight="140dp"
+            android:text="message"
+            android:textColor="@color/black"
+            android:fontFamily="@font/roboto_regular"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_ok"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_message"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/margin_10_dp"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_marginTop="@dimen/margin_5_dp"
+            android:layout_marginEnd="@dimen/margin_10_dp"
+            android:background="@color/purple"
+            android:gravity="center"
+            android:minHeight="@dimen/margin_40_dp"
+            android:text="Ok"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

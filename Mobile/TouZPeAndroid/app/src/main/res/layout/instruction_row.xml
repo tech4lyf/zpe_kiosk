@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="@dimen/margin_5_dp">
+
+    <TextView
+        android:id="@+id/countTv"
+        android:layout_width="15dp"
+        android:layout_height="@dimen/margin_15_dp"
+        android:layout_gravity="center"
+        android:layout_marginEnd="@dimen/margin_5_dp"
+        android:fontFamily="@font/roboto_regular"
+        android:background="@drawable/ic_success_24dp"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="@dimen/margin_16_dp" />
+
+    <TextView
+        android:id="@+id/textTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:gravity="center_vertical"
+        android:fontFamily="@font/roboto_regular"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_8sdp" />
+
+</LinearLayout>

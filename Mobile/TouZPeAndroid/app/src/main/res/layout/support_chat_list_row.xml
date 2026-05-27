@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/incommingRl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:background="@drawable/incomming_bubble"
+        android:minWidth="100dp"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/incomming_userNameTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_marginStart="10dp"
+            android:text="Abhishek Jain (M 28)"
+            android:visibility="gone"
+            android:textColor="@color/blue"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/incomming_MessageTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/incomming_userNameTv"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_marginStart="10dp"
+            android:text="Message which is sent by support team"
+            android:textColor="@color/colorPrimary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/incomming_DateTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/incomming_MessageTv"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_marginTop="10dp"
+            android:text="Mar 11, 2021 12:00 PM"
+            android:textColor="@color/grey"
+            android:textSize="11sp" />
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:id="@+id/sentCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_margin="10dp"
+        android:background="@drawable/outgoing"
+        android:gravity="end"
+        android:minWidth="100dp"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/sent_MessageTv"
+            android:layout_width="wrap_content"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:text="Message which is sent by student"
+            android:textColor="@color/colorPrimary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/sent_DateTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            android:fontFamily="@font/roboto_regular"
+            android:text="Mar 11, 2021 12:00 PM"
+            android:textColor="@color/grey"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+</LinearLayout>

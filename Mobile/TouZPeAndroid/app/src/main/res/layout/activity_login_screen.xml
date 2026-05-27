@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".authScreen.LoginScreen">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/layoutWhatisYourMobileNumber"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_150sdp"
+            android:background="@drawable/bottomrightroundbackground">
+
+            <TextView
+                android:id="@+id/tvSignup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/roboto_regular"
+
+                android:paddingHorizontal="@dimen/_20sdp"
+                android:text="@string/sign_up"
+                android:textAlignment="viewEnd"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_16sdp"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/tvWhatsmobileNumber"
+                android:layout_width="@dimen/_250sdp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvSignup"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:paddingHorizontal="@dimen/_10sdp"
+                android:text="@string/whatiIsMobileNumber"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_16sdp"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:layout_width="@dimen/_200sdp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvWhatsmobileNumber"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:text="@string/welcome_again_we_hope_you_had_the_best_exprience_the_last_time_were_shopping_with_us_but_it_s_first_time_just_sign_in_with_us"
+                android:textColor="@color/white"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/layoutWhatisYourMobileNumber"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:paddingHorizontal="@dimen/_10sdp">
+
+            <TextView
+                android:id="@+id/tvPleaseEnterMobileNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:visibility="gone"
+
+                android:paddingHorizontal="10dp"
+                android:text="@string/please_enter_phone_number_to_verify_your_account"
+                android:textColor="@color/gray"
+                android:textSize="@dimen/_14sdp" />
+
+            <RelativeLayout
+                android:id="@+id/layoutEnterNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvPleaseEnterMobileNumber"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivIndian"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/ic_phonebook" />
+
+                <EditText
+                    android:id="@+id/etMobileNumber"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivIndian"
+                    android:backgroundTint="@color/white"
+
+                    android:fontFamily="@font/roboto_regular"
+                    android:hint="Mobile Number"
+                    android:inputType="number"
+                    android:maxLength="10"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layoutNewPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutEnterNumber"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:visibility="gone"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivconfirmPassword"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/iconpassword" />
+
+                <EditText
+                    android:id="@+id/etNewMPIN"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivconfirmPassword"
+                    android:backgroundTint="@color/white"
+
+                    android:hint="Password"
+                    android:inputType='textPassword'
+                    android:maxLength="20"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+
+            <TextView
+                android:id="@+id/tvForgetPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutNewPassword"
+
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_regular"
+
+                android:paddingVertical="@dimen/_5sdp"
+                android:text="Forgot MPIN ?"
+                android:textAlignment="viewEnd"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12sdp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvForgetPassword"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/roboto_regular"
+                android:background="@drawable/buttonbackgorund"
+
+                android:text="@string/send_verification_code"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12sdp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/btnLogin"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+
+                <TextView
+                    android:id="@+id/tvForgetMPI"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:visibility="gone"
+
+                    android:text="@string/forget_mpin"
+                    android:textAlignment="center"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_12sdp" />
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+</ScrollView>

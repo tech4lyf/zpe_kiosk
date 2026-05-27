@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/iconnavihome"
+            android:title="Menu" />
+        <item
+            android:id="@+id/nav_FundRequestDownline"
+            android:icon="@drawable/iconnavihome"
+            android:title="kush" />
+        <item
+            android:id="@+id/nav_DownlineFundTransfer"
+            android:icon="@drawable/iconnavihome"
+            android:title="@string/app_name" />
+        <item
+            android:id="@+id/nav_AcceptPaymetn"
+            android:icon="@drawable/iconnavihome"
+            android:title="@string/app_name" />
+        <item
+            android:id="@+id/nav_MyCommission"
+            android:icon="@drawable/iconnavihome"
+            android:title="@string/app_name" />
+    </group>
+    <item android:title="Reports">
+        <menu>
+            <item
+                android:id="@+id/nav_RechargeHisty"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+            <item
+                android:id="@+id/nav_FundRequestHistory"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+            <item
+                android:id="@+id/nav_DisputSattelment"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+        </menu>
+    </item>
+    <item android:title="My Account">
+        <menu>
+            <item
+                android:id="@+id/nav_Profile"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+            <item
+                android:id="@+id/nav_share"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name"
+                android:visible="false" />
+            <item
+                android:id="@+id/nav_ChangePassword"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+            <item
+                android:id="@+id/nav_Pin"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+            <item
+                android:id="@+id/nav_TermsCondi"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+            <item
+                android:id="@+id/nav_FAQ"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+            <item
+                android:id="@+id/nav_LogOut"
+                android:icon="@drawable/iconnavihome"
+                android:title="@string/app_name" />
+        </menu>
+    </item>
+</menu>

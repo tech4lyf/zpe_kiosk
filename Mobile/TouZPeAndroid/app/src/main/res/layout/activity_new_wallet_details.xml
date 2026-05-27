@@ -1,0 +1,1349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".wallet.NewWalletDetails">
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/row_toolbar" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:scrollbars="none"
+        android:handwritingBoundsOffsetTop="@dimen/_1sdp"
+
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardElevation="@dimen/_19sdp"
+            android:orientation="vertical"
+            app:cardMaxElevation="@dimen/_30sdp"
+
+            app:cardCornerRadius="@dimen/_5sdp"
+            app:cardBackgroundColor="@color/white">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:layout_height="match_parent">
+
+                <RelativeLayout
+                    android:id="@+id/layoutAmountAndSuccess"
+                    android:layout_width="match_parent"
+                    android:background="@color/purple"
+                    android:layout_height="@dimen/_125sdp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textColor="@color/white"
+                         android:textSize="12sp"
+
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:layout_marginLeft="@dimen/_15sdp"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:textStyle="bold"
+                        android:id="@+id/tvServiceProvider"/>
+                    <ImageView
+                        android:layout_width="@dimen/_65sdp"
+                        android:layout_height="@dimen/_65sdp"
+                        android:layout_centerVertical="true"
+                        android:visibility="gone"
+                        android:layout_below="@+id/tvServiceProvider"
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:layout_marginLeft="@dimen/_15sdp"
+                        android:paddingHorizontal="@dimen/_5sdp"
+                        android:id="@+id/iv_Servicetype"/>
+
+                    <TextView
+                        android:id="@+id/tvAmount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:text="100"
+                        android:layout_marginLeft="@dimen/_10sdp"
+                        android:layout_toEndOf="@+id/iv_Servicetype"
+                        android:textColor="@color/white"
+                        android:paddingHorizontal="@dimen/_5sdp"
+                        android:background="@drawable/background_balance_tl"
+                        android:textSize="@dimen/_18sdp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvDate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/tvAmount"
+                        android:textColor="@color/white"
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:layout_marginLeft="@dimen/_5sdp"
+                        android:paddingHorizontal="@dimen/_5sdp"
+                          android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <com.airbnb.lottie.LottieAnimationView
+                        android:id="@+id/animationView"
+                        android:layout_width="@dimen/_100sdp"
+                        android:layout_height="@dimen/_80sdp"
+                        android:layout_alignParentEnd="true"
+                        app:lottie_autoPlay="true"
+                        app:lottie_loop="false"
+                        app:lottie_rawRes="@raw/two" />
+
+                </RelativeLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    app:cardBackgroundColor="#efefef"
+                    app:cardElevation="@dimen/_25sdp"
+                    app:cardMaxElevation="@dimen/_29sdp"
+                    android:layout_marginBottom="@dimen/_20sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_height="wrap_content"
+                    >
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            android:paddingHorizontal="@dimen/_5sdp"
+                            android:orientation="vertical">
+
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_25sdp"
+
+                                android:layout_marginTop="@dimen/_5sdp">
+                                <ImageView
+                                    android:id="@+id/ivReport"
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/iconreport"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_toEndOf="@+id/ivReport"
+                                    android:layout_weight="1"
+                                     android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_regular"
+                                    android:textColor="@color/black"
+                                    android:layout_marginLeft="@dimen/_10sdp"
+                                    android:layout_centerVertical="true"
+                                    android:text="Transactions Details"/>
+                                <ImageView
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_weight="1"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_gravity="end"
+                                    android:visibility="gone"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/toparrow"/>
+                            </RelativeLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:layout_marginTop="@dimen/_10sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                     android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Transaction Id"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvTransactionsIds"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+
+
+                                android:orientation="horizontal"
+
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Transaction Amount"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvTranctionsAmount"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Order Id"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvOrderIds"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+                                
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Bank Id"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvBankIds"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:id="@+id/layoutOperaterId"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Operator Id"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvOperatorIds"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/layoutTrasnactiontye"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Transactions Type"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                    android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvTransctiontype"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+
+                                    android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:visibility="visible"
+                            android:layout_marginBottom="@dimen/_5sdp"
+
+                            android:paddingHorizontal="@dimen/_5sdp"
+                            android:orientation="vertical">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:background="@color/colorSilver"
+                                android:layout_marginBottom="@dimen/_10sdp"
+                                android:layout_marginHorizontal="@dimen/_5sdp"
+                                android:layout_height="@dimen/_1sdp"
+                                />
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_25sdp"
+
+                                android:layout_marginTop="@dimen/_5sdp">
+                                <ImageView
+                                    android:id="@+id/ivAccountDetails"
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/iconaccountdetails"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_toEndOf="@+id/ivAccountDetails"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_regular"
+                                    android:textColor="@color/black"
+                                    android:layout_marginLeft="@dimen/_10sdp"
+                                    android:layout_centerVertical="true"
+                                    android:text="Account Details"/>
+                                <ImageView
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_weight="1"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_gravity="end"
+                                    android:visibility="gone"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/toparrow"/>
+                            </RelativeLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:layout_marginTop="@dimen/_10sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Account Number"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvAccountNumer"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+
+                                    android:textAlignment="textEnd"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Charges"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvCharges"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+
+                                    android:textAlignment="textEnd"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:id="@+id/layoutRemark"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Remark"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvRemark"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Amount in Words "/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvAmountInWords"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_marginBottom="@dimen/_10sdp"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Verify Date"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvVerifyDate"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="textEnd"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            android:layout_marginTop="@dimen/_10sdp"
+
+                            android:paddingHorizontal="@dimen/_5sdp"
+                            android:orientation="vertical">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:background="@color/colorSilver"
+                                android:layout_marginBottom="@dimen/_10sdp"
+                                android:layout_marginHorizontal="@dimen/_5sdp"
+                                android:layout_height="@dimen/_1sdp"
+                                />
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_25sdp"
+
+                                android:layout_marginTop="@dimen/_5sdp">
+                                <ImageView
+                                    android:id="@+id/ivServiecAccountDetails"
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/iconaddfundreport"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_toEndOf="@+id/ivServiecAccountDetails"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_black"
+                                    android:textColor="@color/black"
+                                    android:layout_marginLeft="@dimen/_20sdp"
+                                    android:layout_centerVertical="true"
+                                    android:text="Service Account Details"/>
+                                <ImageView
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_weight="1"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_gravity="end"
+                                    android:visibility="gone"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/toparrow"/>
+                            </RelativeLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:layout_marginTop="@dimen/_10sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Service Account 1"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvServiceAccount1"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Service Account 2"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvServiceAccount2"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Service Account 3"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvServiceAccount3"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Service Account 4 "/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvServiceAccount4"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Service Account 5"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvServiceAccount5"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            android:layout_marginTop="@dimen/_10sdp"
+
+                            android:paddingHorizontal="@dimen/_5sdp"
+                            android:orientation="vertical">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:layout_marginBottom="@dimen/_10sdp"
+                                android:background="@color/colorSilver"
+                                android:layout_marginHorizontal="@dimen/_5sdp"
+                                android:layout_height="@dimen/_1sdp"
+                                />
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_25sdp"
+
+                                android:layout_marginTop="@dimen/_5sdp">
+                                <ImageView
+                                    android:id="@+id/ivBillDetails"
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/iconaddfundreport"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_toEndOf="@+id/ivBillDetails"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_black"
+                                    android:textColor="@color/black"
+                                    android:layout_marginLeft="@dimen/_20sdp"
+                                    android:layout_centerVertical="true"
+                                    android:text="Bill Details"/>
+                                <ImageView
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_weight="1"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_gravity="end"
+                                    android:visibility="gone"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/toparrow"/>
+                            </RelativeLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:layout_marginTop="@dimen/_10sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Customer Name"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvCustmerName"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Bill No"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvBillNumber"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Bill Date"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvBillDate"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Bill Due Date "/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvBillDueDate"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:visibility="gone"
+
+                            android:paddingHorizontal="@dimen/_5sdp"
+                            android:orientation="vertical">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:background="@color/colorSilver"
+                                android:layout_marginBottom="@dimen/_10sdp"
+                                android:layout_marginHorizontal="@dimen/_5sdp"
+                                android:layout_height="@dimen/_1sdp"
+                                />
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_25sdp"
+
+                                android:layout_marginTop="@dimen/_5sdp">
+                                <ImageView
+                                    android:id="@+id/ivCommission"
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/iconaddfundreport"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_toEndOf="@+id/ivCommission"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_black"
+                                    android:textColor="@color/black"
+                                    android:layout_marginLeft="@dimen/_20sdp"
+                                    android:layout_centerVertical="true"
+                                    android:text="Commission (if any )"/>
+                                <ImageView
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_weight="1"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_gravity="end"
+                                    android:visibility="gone"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/toparrow"/>
+                            </RelativeLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:layout_marginTop="@dimen/_10sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Commission Type"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvCommissionType"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Comission Amount"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvCommissionAmount"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:visibility="gone"
+
+                            android:paddingHorizontal="@dimen/_5sdp"
+                            android:orientation="vertical">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:background="@color/colorSilver"
+                                android:layout_marginBottom="@dimen/_10sdp"
+                                android:layout_marginHorizontal="@dimen/_5sdp"
+                                android:layout_height="@dimen/_1sdp"
+                                />
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_25sdp"
+
+                                android:layout_marginTop="@dimen/_5sdp">
+                                <ImageView
+                                    android:id="@+id/ivCashBack"
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/iconaddfundreport"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_toEndOf="@+id/ivCashBack"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_black"
+                                    android:textColor="@color/black"
+                                    android:layout_marginLeft="@dimen/_20sdp"
+                                    android:layout_centerVertical="true"
+                                    android:text="Commission (if any )"/>
+                                <ImageView
+                                    android:layout_width="@dimen/_25sdp"
+                                    android:layout_weight="1"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_gravity="end"
+                                    android:visibility="gone"
+                                    android:layout_centerVertical="true"
+                                    android:layout_height="@dimen/_25sdp"
+                                    android:src="@drawable/toparrow"/>
+                            </RelativeLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:layout_marginTop="@dimen/_10sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Coupon Code"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvCuponeCode"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingVertical="@dimen/_2sdp"
+                                android:orientation="horizontal"
+                                android:layout_gravity="center"
+                                android:gravity="center_vertical"
+
+                                android:layout_weight="3">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text="Cashback Amount"/>
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:textAlignment="center"
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    android:text=":"/>
+                                <TextView
+                                    android:id="@+id/tvAmountCashBack"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    
+                                      android:textSize="12sp"
+                                    android:fontFamily="@font/roboto_light"
+                                    android:textColor="@color/black"
+                                    />
+                            </LinearLayout>
+
+
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

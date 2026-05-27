@@ -1,0 +1,14 @@
+D:\Demo C# software_Code\NDR-2000_Demo_Software\NDR-2000_Demo_Software\bin\Debug\NDR-2000_Demo_Software.exe
+D:\Demo C# software_Code\NDR-2000_Demo_Software\NDR-2000_Demo_Software\bin\Debug\NDR-2000_Demo_Software.pdb
+D:\Demo C# software_Code\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR_2000_Demo_Software.Form1.resources
+D:\Demo C# software_Code\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR_2000_Demo_Software.Properties.Resources.resources
+D:\Demo C# software_Code\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR-2000_Demo_Software.csproj.GenerateResource.Cache
+D:\Demo C# software_Code\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR-2000_Demo_Software.exe
+D:\Demo C# software_Code\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR-2000_Demo_Software.pdb
+E:\sampath handover\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR-2000_Demo_Software.exe
+E:\sampath handover\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR-2000_Demo_Software.pdb
+E:\sampath handover\NDR-2000_Demo_Software\NDR-2000_Demo_Software\bin\Debug\NDR-2000_Demo_Software.exe
+E:\sampath handover\NDR-2000_Demo_Software\NDR-2000_Demo_Software\bin\Debug\NDR-2000_Demo_Software.pdb
+E:\sampath handover\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR_2000_Demo_Software.Form1.resources
+E:\sampath handover\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR_2000_Demo_Software.Properties.Resources.resources
+E:\sampath handover\NDR-2000_Demo_Software\NDR-2000_Demo_Software\obj\x86\Debug\NDR-2000_Demo_Software.csproj.GenerateResource.Cache

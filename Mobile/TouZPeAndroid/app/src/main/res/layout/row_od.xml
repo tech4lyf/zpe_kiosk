@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:cardElevation="@dimen/_30sdp"
+    app:cardBackgroundColor="@color/white"
+    android:layout_marginBottom="@dimen/_2sdp"
+    app:cardCornerRadius="@dimen/_5sdp"
+    app:cardMaxElevation="@dimen/_40sdp"
+    android:layout_marginHorizontal="@dimen/_5sdp"
+    android:paddingStart="@dimen/margin_5_dp"
+    android:paddingEnd="@dimen/_5sdp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginRight="@dimen/_10sdp"
+    android:elevation="@dimen/_30sdp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:padding="@dimen/_5sdp"
+        android:layout_height="wrap_content"
+
+      >
+
+        <TextView
+            android:id="@+id/tvServiceProvider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_5_dp"
+            android:maxLines="1"
+            android:fontFamily="@font/roboto_regular"
+            android:visibility="gone"
+            android:layout_toStartOf="@+id/ivDownloadDoc"
+            android:minLines="1"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:text="UPI QR Payment" />
+        <ImageView
+            android:layout_width="@dimen/_30sdp"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone"
+            android:fontFamily="@font/roboto_regular"
+            android:id="@+id/ivDownloadDoc"
+            android:layout_height="@dimen/_30sdp"
+            android:src="@drawable/icondownload"/>
+
+        <TextView
+            android:id="@+id/tvDownload"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/roboto_regular"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/margin_2_dp"
+            android:layout_marginEnd="@dimen/margin_5_dp"
+
+            android:background="@drawable/wallet_background"
+            android:gravity="center"
+            android:minWidth="@dimen/dimen_50dp"
+            android:minHeight="35dp"
+            android:paddingHorizontal="@dimen/_5sdp"
+            android:text="Download"
+            android:textColor="@color/white"
+            android:textSize="@dimen/textsize12_sp"
+            android:visibility="gone" />
+
+        <RelativeLayout
+            android:id="@+id/rl1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+     >
+
+            <TextView
+                android:id="@+id/txtTransactionID"
+                android:layout_width="wrap_content"
+                android:layout_toEndOf="@+id/ivdoc"
+                android:layout_height="wrap_content"
+                android:maxLines="4"
+                android:textStyle="bold"
+                android:minLines="1"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:textColor="@color/black"
+                android:fontFamily="@font/roboto_regular"
+                android:textSize="14sp"
+                tools:text="Commissions: 100013" />
+            <LinearLayout
+                android:id="@+id/layoutAmount"
+                android:layout_width="match_parent"
+                android:layout_toEndOf="@+id/ivdoc"
+                android:layout_height="wrap_content"
+                android:weightSum="3"
+                android:layout_below="@+id/txtTransactionID"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/service_account"
+                    android:layout_width="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_weight="2"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/_5sdp"
+                    android:layout_toEndOf="@+id/ivdoc"
+                    android:layout_below="@+id/txtTransactionID"
+                    android:maxLines="1"
+
+                    android:visibility="visible"
+                    android:minLines="1"
+                    android:paddingVertical="@dimen/_2sdp"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="UPI QR Payment" />
+                <TextView
+                    android:id="@+id/trans_amount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_below="@+id/txtTransactionID"
+                    android:maxLines="1"
+                    android:gravity="end"
+
+                    android:visibility="visible"
+                    android:layout_weight="1"
+
+                    android:minLines="1"
+                    android:paddingHorizontal="@dimen/_5sdp"
+                    android:paddingVertical="@dimen/_2sdp"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="UPI QR Payment" />
+
+                <TextView
+                    android:id="@+id/txtRemark"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:layout_toEndOf="@+id/ivdoc"
+                    android:layout_below="@+id/txtTransactionID"
+
+                    android:visibility="gone"
+
+                    android:paddingHorizontal="@dimen/_5sdp"
+                    android:paddingVertical="@dimen/_2sdp"
+                    android:textColor="@color/colorRed"
+
+                    android:textSize="12sp"
+                    tools:text="UPI QR Payment" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/layoutDATE"
+                android:layout_width="match_parent"
+                android:layout_toEndOf="@+id/ivdoc"
+                android:layout_height="wrap_content"
+                android:weightSum="3"
+                android:layout_below="@+id/layoutAmount"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/trans_id"
+                    android:layout_width="wrap_content"
+                    android:layout_weight="2"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/roboto_regular"
+                    android:paddingLeft="@dimen/_5sdp"
+                    android:layout_toEndOf="@+id/ivdoc"
+                    android:layout_below="@+id/txtTransactionID"
+                    android:maxLines="1"
+
+                    android:visibility="visible"
+                    android:minWidth="@dimen/_150sdp"
+                    android:minLines="1"
+                    android:paddingVertical="@dimen/_2sdp"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    tools:text="UPI QR Payment" />
+                <TextView
+                    android:id="@+id/trans_status"
+                    android:layout_width="@dimen/_100sdp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:fontFamily="@font/roboto_regular"
+                    android:maxWidth="@dimen/_100sdp"
+                    android:layout_below="@+id/txtTransactionID"
+                    android:maxLines="1"
+
+                    android:visibility="visible"
+                    android:layout_weight="1"
+
+                    android:minLines="1"
+                    android:paddingHorizontal="@dimen/_5sdp"
+                    android:textAlignment="center"
+                    android:paddingVertical="@dimen/_2sdp"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    tools:text="UPI QR Payment" />
+
+
+
+            </LinearLayout>
+
+
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/ivdoc"
+                android:layout_width="@dimen/_60sdp"
+                android:layout_height="@dimen/_60sdp"
+                android:scaleType="centerCrop"
+
+                android:src="@drawable/logo"
+                app:civ_border_overlay="false" />
+
+            <TextView
+                android:id="@+id/trans_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_alignParentEnd="true"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_toEndOf="@+id/ivdoc"
+                android:maxLines="4"
+                android:minLines="1"
+                android:layout_below="@+id/layoutDATE"
+                android:textColor="@color/colorText"
+                android:textSize="12sp"
+                android:visibility="visible"
+                tools:text="Charges: 0" />
+
+        </RelativeLayout>
+
+
+
+
+
+    </RelativeLayout>
+
+
+</androidx.cardview.widget.CardView>

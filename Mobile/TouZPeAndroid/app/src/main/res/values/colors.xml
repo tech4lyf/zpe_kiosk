@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange">#dd2c00</color>
+    <color name="purple">#202068</color>
+
+    <color name="purple_200">#202068</color>
+    <color name="colorPrimary">#202068</color>
+    <color name="purple_500">#202068</color>
+    <color name="purple_700">#202068</color>
+    <color name="teal_200">#202068</color>
+    <color name="teal_700">#202068</color>
+    <color name="blue">#202068</color>
+    <color name="darkblue">#202068</color>
+    <color name="colorOranget">#ff9800</color>
+    <color name="colorButtonNormal">#D81B60</color>
+    <color name="grey">#616161</color>
+    <color name="default_indicator_color_unselected">#616161</color>
+    <color name="lightblue">#202068</color>
+
+    <color name="colorSilver">#D8D8D8</color>
+
+    <color name="colorTransparant">#1B2196F3</color>
+    <color name="gray">#212121</color>
+    <color name="gold">#202068</color>
+    <color name="lighgray">#212121</color>
+    <color name="F9F9F9">#F9F9F9</color>
+    <color name="plachHoldercolor">#8E8C90</color>
+    <color name="grayplaceholdercolor">#646264</color>
+    <color name="textcolor">#453F48</color>
+    <color name="activeTextcolot">#63B879</color>
+
+    <color name="colorBalanceTL">#067906</color>
+    <color name="whitecolor">#f7f7f7</color>
+
+    <color name="colorGreen">#008000</color>
+
+    <color name="colorWhite">#f7f7f7</color>
+
+    <color name="color_light_blue">#0B9ECF</color>
+    <color name="colorText">#3C3C3C</color>
+
+    <color name="colorRed">#FF0000</color>
+    <color name="colorGrey">#A13F3F3F</color>
+    <color name="colorTxtTitle">#979797</color>
+    <color name="colorStatusRechpending">#FFC107</color>
+    <color name="colorGreen1">#3EF03E</color>
+    <color name="spintxtOPtColor">#333</color>
+    <color name="colorBillFetch">#4caf50</color>
+    <color name="colorDecliBackground">#d1d5dd</color>
+    <color name="colorLightGrey">#f0f0f0</color>
+    <color name="colorback">#FAF8F8</color>
+    <color name="colorUnread">#e8e8e8</color>
+</resources>

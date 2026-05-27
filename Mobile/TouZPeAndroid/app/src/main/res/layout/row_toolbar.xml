@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/margin_50_dp"
+    android:background="@color/purple"
+    android:minHeight="@dimen/margin_50_dp">
+
+    <ImageView
+        android:id="@+id/iv_back"
+        android:layout_width="@dimen/margin_40_dp"
+        android:layout_height="@dimen/margin_40_dp"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/margin_5_dp"
+        android:padding="@dimen/margin_5_dp"
+        android:src="@drawable/iv_back" />
+
+    <TextView
+        android:id="@+id/tv_titile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:fontFamily="@font/roboto_regular"
+        android:layout_toEndOf="@+id/iv_back"
+        android:text="Header"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/ivAdd"
+        android:layout_width="@dimen/margin_40_dp"
+        android:visibility="gone"
+        android:layout_height="@dimen/margin_40_dp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginStart="@dimen/margin_5_dp"
+        android:padding="@dimen/margin_5_dp"
+        android:layout_marginRight="@dimen/_10sdp"
+        android:src="@drawable/icon_add" />
+
+</RelativeLayout>

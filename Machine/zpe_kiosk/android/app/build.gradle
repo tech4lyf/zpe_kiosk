@@ -1,0 +1,134 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader('UTF-8') { reader ->
+        localProperties.load(reader)
+    }
+}
+
+def flutterVersionCode = localProperties.getProperty('flutter.versionCode')
+if (flutterVersionCode == null) {
+    flutterVersionCode = '1'
+}
+
+def flutterVersionName = localProperties.getProperty('flutter.versionName')
+if (flutterVersionName == null) {
+    flutterVersionName = '1.0'
+}
+
+android {
+    namespace "com.tech4lyf.zpe_kiosk"
+    compileSdkVersion 34
+    ndkVersion flutter.ndkVersion
+
+    packagingOptions {
+        pickFirst 'lib/x86/libc++_shared.so'
+        pickFirst 'lib/x86_64/libc++_shared.so'
+        pickFirst 'lib/armeabi-v7a/libc++_shared.so'
+        pickFirst 'lib/arm64-v8a/libc++_shared.so'
+
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lintOptions {
+        // Returns whether lint should be quiet (for example, not write informational messages such as paths to report files written)
+        quiet true
+
+        // Whether lint should set the exit code of the process if errors are found
+        abortOnError false
+
+        // Returns whether lint will only check for errors (ignoring warnings)
+        ignoreWarnings true
+
+        // Returns whether lint should check for fatal errors during release builds. Default is true.
+        // If issues with severity "fatal" are found, the release build is aborted.
+        checkReleaseBuilds false
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+
+    sourceSets {
+        main.java.srcDirs += 'src/main/kotlin'
+    }
+
+    defaultConfig {
+        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+        applicationId "com.tech4lyf.zpe_kiosk"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-gradle-build-configuration.
+        minSdkVersion 22
+        targetSdkVersion flutter.targetSdkVersion
+        versionCode flutterVersionCode.toInteger()
+        versionName flutterVersionName
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+
+
+            // TODO: Add your own signing config for the release build.
+            // Signing with the debug keys for now, so `flutter run --release` works.
+            signingConfig signingConfigs.debug
+        }
+    }
+}
+
+flutter {
+    source '../..'
+}
+
+dependencies {
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/Zpe/R&D/Acceptor/app/libs/sspcoms.jar"))
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/Zpe/R&D/Acceptor/app/libs/d2xx.jar"))
+//    implementation(files("/Users/iamakashrajasingh/StudioProjects/MAtmTest/app/libs/fingpaymicroatm.aar"))
+//    implementation(files("/Users/iamakashrajasingh/StudioProjects/MAtmTest/app/libs/fingpaymicroatm-release_V2.1.aar"))
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/MAtmTest/app/libs/fingpaymicroatm-release_V2.0.aar"))
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/MAtmTest/app/libs/morefun_mpos_sdk_v2.1.20210628.jar"))
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/MAtmTest/app/libs/mosambeelib_v_1.1.0.0007.08.aar"))
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/Zpe/R&D/cashino-printer/usbprinter/libs/printerlibs.jar"))
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/Zpe/R&D/cashino-printer/usbprinter/libs/simple-xml-2.7.1.jar"))
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/AEPSTest/app/libs/mantra.mfs100.aar"))
+    implementation(files("/Users/iamakashrajasingh/StudioProjects/AEPSTest/app/libs/java-json.jar"))
+//    implementation(files("/Users/iamakashrajasingh/StudioProjects/WiseasySDK/Demo/SDKDemo/wPOS_SDKDemo/app/libs/cortexdecodersdk-release.aar"))
+//    implementation(files("/Users/iamakashrajasingh/StudioProjects/WiseasySDK/Demo/SDKDemo/wPOS_SDKDemo/app/libs/SDK4BaseBinderV2.2.12.jar"))
+//    implementation(files("/Users/iamakashrajasingh/StudioProjects/WiseasySDK/Demo/SDKDemo/wPOS_SDKDemo/app/libs/SDK4EmvBinderV2.2.12.jar"))
+//    implementation(files("/Users/iamakashrajasingh/StudioProjects/WiseasySDK/Demo/SDKDemo/wPOS_SDKDemo/app/libs/SDK4KeyManagerBinderV2.2.02.jar"))
+
+//    implementation("com.gitlab.isu_service:commonadminsdui:matm_sdui_prod_0.0.6")
+    implementation ('com.gitlab.isu_service:commonadminsdui:matm_sdui_prod_0.0.6') {
+        // Force a specific version of the android-pdf-viewer
+        exclude group: 'com.github.barteksc', module: 'android-pdf-viewer'
+    }
+//    implementation("com.github.barteksc:android-pdf-viewer:3.2.0-beta.1")
+//    implementation("com.github.barteksc:android-pdf-viewer:2.8.2")
+    implementation("io.insert-koin:koin-android:3.3.0")
+    implementation("io.insert-koin:koin-androidx-navigation:3.3.0")
+    implementation("io.insert-koin:koin-androidx-compose:3.3.0")
+
+    implementation 'androidx.appcompat:appcompat:1.6.0'
+    implementation 'com.github.felHR85:UsbSerial:6.1.0'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'org.bouncycastle:bcprov-jdk18on:1.77'
+    implementation 'com.google.code.gson:gson:2.8.6'
+    implementation 'com.google.code.ksoap2-android:ksoap2-android:3.6.2'
+    implementation files('/Users/iamakashrajasingh/Downloads/ksoap2-android-3.6.2.jar')
+    implementation('org.apache.velocity:velocity:1.7')
+    implementation('com.izettle:html2bitmap:1.9')
+    implementation 'androidx.activity:activity:1.8.0'
+    implementation 'com.github.mik3y:usb-serial-for-android:3.4.6'
+}

@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".authScreen.UserRegistractionsActivtity">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:id="@+id/layoutWhatisYourMobileNumber"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_150sdp"
+            android:background="@drawable/bottomrightroundbackground">
+
+            <TextView
+                android:id="@+id/tvSignup"
+                android:layout_width="match_parent"
+                android:fontFamily="@font/roboto_light"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:paddingHorizontal="@dimen/_20sdp"
+                android:text="@string/sign_in"
+                android:textAlignment="viewEnd"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_16sdp" />
+
+            <TextView
+                android:id="@+id/tvWhatsmobileNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvSignup"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_light"
+                android:text="@string/justafew"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_14sdp"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:layout_width="@dimen/_200sdp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvWhatsmobileNumber"
+                android:paddingHorizontal="@dimen/_5sdp"
+                android:paddingVertical="@dimen/_5sdp"
+                android:text="@string/welcome_again_we_hope_you_had_the_best_exprience_the_last_time_were_shopping_with_us_but_it_s_first_time_just_sign_in_with_us"
+                android:textColor="@color/white"
+                android:fontFamily="@font/roboto_light"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/layoutWhatisYourMobileNumber"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:paddingHorizontal="@dimen/_10sdp">
+
+            <TextView
+                android:id="@+id/tvEnterbelowdetails"
+                android:layout_width="wrap_content"
+                android:fontFamily="@font/roboto_light"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:text="@string/please_enter_below_details"
+                android:textColor="@color/gray"
+                android:textSize="@dimen/_14sdp" />
+
+            <RelativeLayout
+                android:id="@+id/layoutName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvEnterbelowdetails"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivIndian"
+                    android:layout_width="@dimen/_30sdp"
+                    android:tint="@color/purple"
+                    android:backgroundTint="@color/purple"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/iconnavihome" />
+
+                <EditText
+                    android:id="@+id/etName"
+                    android:fontFamily="@font/roboto_light"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:tint="@color/purple"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivIndian"
+                    android:backgroundTint="@color/white"
+                    
+                    android:hint="First Name"
+                    android:inputType="text"
+                    android:maxLength="20"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/lyaoutlastName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutName"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivLastName"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/iconnavihome" />
+
+                <EditText
+                    android:id="@+id/etLastName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivLastName"
+                    android:backgroundTint="@color/white"
+                    android:fontFamily="@font/roboto_light"
+                    
+                    android:hint="@string/lastName"
+                    android:inputType="text"
+                    android:maxLength="20"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layoutMobileNubmber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/lyaoutlastName"
+                android:visibility="gone"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivpassword"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/iconhomedeactive" />
+
+                <EditText
+                    android:id="@+id/etFatherName"
+                    android:layout_width="match_parent"
+                    android:fontFamily="@font/roboto_light"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivpassword"
+                    android:backgroundTint="@color/white"
+                    
+                    android:hint="Father Name"
+                    android:inputType="text"
+                    android:maxLength="30"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layoutfathername"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/lyaoutlastName"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivFathername"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/ic_phonebook" />
+
+                <EditText
+                    android:id="@+id/etMobileNumber"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivFathername"
+                    android:backgroundTint="@color/white"
+                    
+                    android:hint="@string/mobile_number"
+                    android:inputType="number"
+                    android:fontFamily="@font/roboto_light"
+                    android:maxLength="10"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+
+            <RelativeLayout
+                android:id="@+id/layoutPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutfathername"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivlocalpassword"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/iconaddfundreport" />
+
+                <EditText
+                    android:id="@+id/etUserEmail"
+                    android:fontFamily="@font/roboto_light"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivlocalpassword"
+
+                    android:backgroundTint="@color/white"
+                    
+                    android:hint="Email Address"
+                    android:inputType="text"
+                    android:maxLength="50"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layoutAadarCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutPassword"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivAadhar"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:tint="@color/purple"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/iconaadhar" />
+
+                <EditText
+                    android:id="@+id/etAadharNumber"
+                    android:fontFamily="@font/roboto_light"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivAadhar"
+
+                    android:backgroundTint="@color/white"
+
+                    android:hint="Aadhar Number"
+                    android:inputType="number"
+                    android:maxLength="12"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@+id/layoutPinCode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutAadarCard"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivPin"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/iconpassbook" />
+
+                <EditText
+                    android:id="@+id/etPinCode"
+                    android:fontFamily="@font/roboto_light"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivPin"
+
+                    android:backgroundTint="@color/white"
+
+                    android:hint="Pin Code"
+                    android:inputType="number"
+                    android:maxLength="6"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layoutMPin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutPinCode"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/textinputstyle"
+                android:paddingHorizontal="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/ivMPIN"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/iconpin" />
+
+                <EditText
+                    android:id="@+id/etMPIN"
+                    android:layout_width="match_parent"
+                    android:fontFamily="@font/roboto_light"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/ivMPIN"
+
+                    android:backgroundTint="@color/white"
+
+                    android:hint="MPIN"
+                    android:inputType="number"
+                    android:maxLength="6"
+                    android:minHeight="@dimen/_40sdp"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:textColorHint="@color/plachHoldercolor" />
+
+
+            </RelativeLayout>
+
+
+            <RelativeLayout
+                android:id="@+id/layout_check_box"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layoutMPin"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatCheckBox
+                    android:id="@+id/checkbox"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:buttonTint="@color/lightblue"
+                    android:checked="false" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="7dp"
+                    android:layout_toEndOf="@+id/checkbox">
+
+                    <TextView
+                        android:id="@+id/iagreetv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="I agree "
+                        android:fontFamily="@font/roboto_light"
+                        android:textColor="@color/black"
+                        android:textColorLink="@color/lightblue"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tv_term_and_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_light"
+                        android:layout_toEndOf="@+id/iagreetv"
+                        android:text="@string/term_and_condiciton"
+                        android:textColor="@color/lightblue"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/to_register"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@+id/tv_term_and_id"
+                        android:paddingStart="1dp"
+                        android:fontFamily="@font/roboto_light"
+                        android:text="to Register"
+                        android:textColor="@color/white"
+                        android:textSize="13sp" />
+
+
+                </RelativeLayout>
+
+
+            </RelativeLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layout_check_box"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:fontFamily="@font/roboto_light"
+                android:layout_marginBottom="@dimen/_20sdp"
+                android:background="@drawable/buttonbackgorund"
+                android:text="Send Verfication Code"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+</ScrollView>
